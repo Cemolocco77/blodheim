@@ -23,6 +23,7 @@
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <link rel="preload" href="assets/fonts/Cinzel-Bold.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="assets/site.css?v=634a0899">
+<link rel="stylesheet" href="assets/fragman/fragman.css">
 </head>
 <body class="page-home">
 <a class="skip" href="#main">İçeriğe geç</a>
@@ -46,10 +47,16 @@
       <p class="kicker">Kuzey&#x27;in destanı seni bekliyor</p>
       <div class="hero-spacer"></div>
       <p class="lead">Kuzey&#x27;in karanlık fiyortlarında geçen bir Viking rol yapma oyunu. Sıradan bir savaşçı olarak başla; akınlarla, mağaralarla ve arenadaki zaferlerle adını destanlara yazdır.</p>
+      <a class="hero-trailer-link trailer-compact" data-trailer href="assets/fragman/blodheim-fragman.mp4"><span class="trailer-play" aria-hidden="true">&#9654;</span>Fragmanı izle</a>
       <div class="stores"><span class="store soon" aria-disabled="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.2v17.6c0 .8.9 1.3 1.6.9l14.2-8.8c.6-.4.6-1.4 0-1.8L6.6 2.3C5.9 1.9 5 2.4 5 3.2z"/></svg><span><small>Yakında</small><b>Google Play</b></span></span><span class="store soon" aria-disabled="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 1.5h8A2.5 2.5 0 0 1 18.5 4v16a2.5 2.5 0 0 1-2.5 2.5H8A2.5 2.5 0 0 1 5.5 20V4A2.5 2.5 0 0 1 8 1.5zm0 2a.5.5 0 0 0-.5.5v16c0 .3.2.5.5.5h8c.3 0 .5-.2.5-.5V4a.5.5 0 0 0-.5-.5h-1.6l-.5 1h-3.8l-.5-1H8zm4 15a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"/></svg><span><small>Yakında</small><b>App Store</b></span></span></div>
       <p class="facts">Ücretsiz · Android 8.0+ · iOS 15+ · Türkçe / English</p>
     </div>
-    <figure class="hero-poster"><img src="assets/img/poster-840.webp" alt="Ay ışığında kayanın üstünde duran Viking savaşçısı, aşağıda fiyort köyü" width="840" height="1050"></figure>
+    <figure class="hero-poster trailer-poster">
+      <a data-trailer href="assets/fragman/blodheim-fragman.mp4">
+        <img src="assets/fragman/blodheim-kapak.webp" alt="" width="800" height="1194">
+        <span class="trailer-caption"><span><span class="trailer-play" aria-hidden="true">&#9654;</span>Fragmanı izle</span><time datetime="PT30S">0:30</time></span>
+      </a>
+    </figure>
   </div>
 </section>
 
@@ -148,5 +155,10 @@
     </nav>
   </div>
 </footer>
+<dialog class="trailer-dialog" aria-label="Blodheim fragmanı">
+  <div class="trailer-toolbar"><strong>Blodheim fragmanı</strong><button type="button" aria-label="Kapat" autofocus>&times;</button></div>
+  <video width="720" height="1280" poster="assets/fragman/blodheim-kapak.webp" controls playsinline preload="none" aria-label="Blodheim fragmanı"></video>
+</dialog>
+<script defer src="assets/fragman/fragman.js"></script>
 </body>
 </html>

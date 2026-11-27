@@ -1,0 +1,51 @@
+.hero-trailer-link {
+  display: inline-flex;
+  align-items: center;
+  gap: .7em;
+  padding: 9px 17px;
+  border: 1px solid var(--gold);
+  border-radius: 30px;
+  background: #e6bb68;
+  color: #1a160e;
+  text-decoration: none;
+  font-weight: 700;
+}
+.hero-trailer-link:hover { background: #f5cd84; color: #1a160e; }
+.trailer-play { font: 12px/1 system-ui, sans-serif; }
+.trailer-compact { margin-bottom: 20px; }
+.hero-poster.trailer-poster { width: min(33vw, 354px); }
+.trailer-poster a { display: block; position: relative; color: var(--fg); text-decoration: none; }
+.trailer-poster a:focus-visible { outline-offset: -4px; z-index: 1; }
+.hero-poster.trailer-poster img { aspect-ratio: auto; height: auto; }
+.trailer-caption {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 14px;
+  background: #10191c;
+  border-top: 1px solid rgba(230,187,104,.35);
+  color: var(--gold);
+}
+.trailer-caption span { font-weight: 700; }
+.trailer-poster time { color: var(--fg); font-size: .9rem; }
+.trailer-caption .trailer-play { margin-right: .5em; }
+.trailer-poster:focus-within { outline: 2px solid var(--gold); outline-offset: 4px; }
+.trailer-poster:hover { border-color: var(--gold); }
+@media (min-width: 900px) { .trailer-compact { display: none; } }
+.trailer-dialog {
+  width: min(435px, calc(94vh * .5625 - 32px), calc(100vw - 24px));
+  width: min(435px, calc(94dvh * .5625 - 32px), calc(100vw - 24px));
+  max-height: 96vh;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--bg);
+  color: var(--fg);
+}
+.trailer-dialog::backdrop { background: rgba(3,7,9,.93); }
+.trailer-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 0 4px 0 12px; }
+.trailer-toolbar strong { font-size: 1rem; }
+.trailer-toolbar button { padding: 0; width: 44px; height: 44px; font: 26px/1 var(--body); border: 0; border-radius: 6px; background: transparent; color: var(--fg); cursor: pointer; }
+.trailer-toolbar button:focus-visible { outline-offset: -4px; }
+.trailer-dialog video { display: block; width: 100%; height: auto; aspect-ratio: 9/16; object-fit: contain; background: #080d0f; }
