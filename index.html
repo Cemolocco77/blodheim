@@ -4,10 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Blodheim: Viking rol yapma oyunu</title>
+<script>
+if (!document.referrer.startsWith(location.origin) && !/bot|crawl|spider/i.test(navigator.userAgent)
+  && !navigator.languages.some((l) => /^(tr|az)/i.test(l)) && Intl.DateTimeFormat().resolvedOptions().timeZone !== "Europe/Istanbul")
+  location.replace("en/" + location.hash);
+</script>
 <meta name="description" content="Viking savaşçını yetiştir: akınlara çık, mağaraları fethet, arenada adını duyur. Android ve iOS için Blodheim.">
 <meta name="theme-color" content="#0c1113">
 <link rel="canonical" href="https://blodheim.com/">
-<link rel="alternate" hreflang="tr" href="https://blodheim.com/"><link rel="alternate" hreflang="en" href="https://blodheim.com/en/"><link rel="alternate" hreflang="x-default" href="https://blodheim.com/">
+<link rel="alternate" hreflang="tr" href="https://blodheim.com/"><link rel="alternate" hreflang="en" href="https://blodheim.com/en/"><link rel="alternate" hreflang="x-default" href="https://blodheim.com/en/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Blodheim">
 <meta property="og:title" content="Blodheim: Viking rol yapma oyunu">
@@ -22,7 +27,7 @@
 <link rel="icon" type="image/png" sizes="192x192" href="assets/img/icon-192.png">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <link rel="preload" href="assets/fonts/Cinzel-Bold.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="assets/site.css?v=c24cf121">
+<link rel="stylesheet" href="assets/site.css?v=d79fff75">
 <link rel="stylesheet" href="assets/fragman/fragman.css">
 </head>
 <body class="page-home" data-play="https://play.google.com/store/apps/details?id=com.dengizligames.blodheim" data-ios="https://apps.apple.com/tr/app/blodheim/id6832612555?l=tr">
@@ -139,7 +144,7 @@
       <figcaption><h3>Bölüm 2: Zindan &amp; Boss</h3><p>0:24</p></figcaption>
     </figure>
     <figure class="half half-b">
-      <a class="phone" data-trailer data-poster="assets/fragman/blodheim-kapak.webp" data-title="Bölüm 1: Resmi Fragman" href="assets/fragman/blodheim-fragman.mp4" aria-label="Fragmanı izle: Bölüm 1: Resmi Fragman"><img src="assets/fragman/blodheim-kapak.webp" alt="" width="800" height="1194" loading="lazy" decoding="async"><span class="play" aria-hidden="true">&#9654;</span></a>
+      <a class="phone" data-trailer data-poster="assets/fragman/blodheim-kapak.webp" data-title="Bölüm 1: Resmi Fragman" href="assets/fragman/blodheim-bolum1-tr.mp4" aria-label="Fragmanı izle: Bölüm 1: Resmi Fragman"><img src="assets/fragman/blodheim-kapak.webp" alt="" width="800" height="1194" loading="lazy" decoding="async"><span class="play" aria-hidden="true">&#9654;</span></a>
       <figcaption><h3>Bölüm 1: Resmi Fragman</h3><p>0:30</p></figcaption>
     </figure>
   </div>
@@ -194,6 +199,6 @@
   <video width="720" height="1280" poster="assets/fragman/blodheim-bolum2-kapak-tr.webp" controls playsinline preload="none" aria-label="Blodheim fragmanı"></video>
 </dialog>
 <script defer src="assets/fragman/fragman.js"></script>
-<script defer src="assets/ana.js?v=c24cf121"></script>
+<script defer src="assets/ana.js?v=d79fff75"></script>
 </body>
 </html>
