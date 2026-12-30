@@ -4,8 +4,22 @@
   const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
   document.documentElement.classList.add("js");
 
-  // Telefonda "Şimdi indir" doğrudan o telefonun mağazasını açar
+  // Davet sayfası (?kod=ABC234): kod görünür, kopyalanır; Google Play bağlantısı kodu taşır (oyun ilk açılışta okur)
   const store = document.body.dataset;
+  const davet = document.getElementById("davet"), kod = (new URLSearchParams(location.search).get("kod") || "").trim().toUpperCase();
+  if (davet && /^[A-HJ-NP-Z2-9]{6}$/.test(kod)) {
+    const play = store.play + "&referrer=" + encodeURIComponent("davet=" + kod);
+    for (const a of $("a")) if (a.href === store.play) a.href = play;
+    store.play = play;
+    for (const a of $("a.lang")) a.href += "?kod=" + kod;
+    document.getElementById("davet-kod").textContent = kod;
+    davet.hidden = false;
+    document.addEventListener("click", (e) => { if (e.target.closest("a")?.href === store.ios) navigator.clipboard?.writeText(kod).catch(() => {}); });   // iPhone: oyunda "Yapıştır"
+    const b = davet.querySelector("button"), ad = b.textContent;
+    b.addEventListener("click", () => navigator.clipboard.writeText(kod).then(() => { b.textContent = b.dataset.ok; setTimeout(() => { b.textContent = ad; }, 2000); }, () => getSelection().selectAllChildren(document.getElementById("davet-kod"))));
+  }
+
+  // Telefonda "Şimdi indir" doğrudan o telefonun mağazasını açar
   const ios = /iPhone|iPad|iPod/.test(navigator.userAgent);
   const url = ios ? store.ios : /Android/.test(navigator.userAgent) ? store.play : "";
   if (url) for (const a of $("[data-get]")) a.href = url;
